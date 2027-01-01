@@ -61,7 +61,7 @@ QA_ADAPTER=rest python -m sdk_journey
 
 `QA_ADAPTER=rest` uses the generic HTTP adapter: set `TARGET_BASE_URL`, `TARGET_API_KEY` (a throwaway credential) and optionally `TARGET_API_PREFIX`,
 `TARGET_ENDPOINTS_JSON`, `TARGET_ID_PATH` and `TARGET_STATE_PATH` if your response shapes differ. For an SDK, copy
-`adapters/vendor_sdk_template.py`, fill in the calls, and set `QA_ADAPTER=vendor`. Optional capabilities you do not implement are reported as gaps.
+`sdk_journey/adapters/vendor_sdk_template.py`, fill in the calls, and set `QA_ADAPTER=vendor`. Optional capabilities you do not implement are reported as gaps.
 
 All configuration comes from environment variables or a local `.env` file (ignored by git). Keys are never read from
 files that are committed and never written to logs, reports or evidence.
