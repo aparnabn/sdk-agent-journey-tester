@@ -1,5 +1,7 @@
 # SDK agent-journey tester
 
+[![CI](https://github.com/aparnabn/sdk-agent-journey-tester/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/aparnabn/sdk-agent-journey-tester/actions/workflows/ci.yml)
+
 A journey test that uses a sandbox platform **the way an AI coding agent does through a client SDK**: discover sizes and templates, create a sandbox, run a first command, upload a script, install a package, run it, stream output, download results, expose a port, extend/stop/start, delete. It measures time-to-first-use and logs *friction*. The client is behind a small adapter interface, so it works with any vendor SDK or a plain REST API.
 
 > **How this was built:** outcome-directed agentic engineering. Aparna Narayana wrote the specs, test harnesses, acceptance gates and verification loops; AI coding agents wrote much of the code; she reviewed, tested and decided what shipped.
