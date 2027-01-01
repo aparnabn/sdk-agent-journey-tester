@@ -1,0 +1,1 @@
+# Standard library only (Python 3.10+). Add your vendor SDK here if you use the vendor adapter.

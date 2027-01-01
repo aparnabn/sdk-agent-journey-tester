@@ -1,0 +1,21 @@
+# secrets and local config
+.env
+.env.*
+!.env.example
+# run output: never commit
+results/
+evidence/
+logs/
+*.log
+*.jsonl
+*.pdf
+*.xlsx
+*.zip
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.DS_Store
